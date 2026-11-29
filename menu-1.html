@@ -1,0 +1,880 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معجنات عين المريسة - Mouajant Ain Al Mrayse</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Cairo:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0d2238',
+              deep: '#15324d',
+              terracotta: '#b85437',
+              olive: '#4a5938',
+              gold: '#c99a4c',
+              cream: '#faf7f2',
+              card: '#ffffff',
+              border: '#e8e2d5',
+              subtle: '#f3efe6',
+              charcoal: '#222831',
+              muted: '#687280'
+            }
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+            latin: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @media print {
+      body {
+        background: #fff !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .page-shadow {
+        box-shadow: none !important;
+      }
+    }
+    .arabic-title {
+      font-family: 'Amiri', serif;
+    }
+    .latin-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      direction: ltr;
+      display: inline-block;
+    }
+    .tabular-numbers {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-[#242b35] text-brand-charcoal min-h-[884px] py-10 px-4 flex flex-col items-center justify-center font-arabic" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Print / View Controls for Convenience -->
+  <div class="no-print max-w-[1140px] w-full mb-4 flex items-center justify-between text-xs text-white/80 px-2">
+    <div class="flex items-center gap-2">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+      <span>قائمة طعام معجنات عين المريسة جاهزة للطباعة والتعديل (Bilingual Dine-in &amp; Takeaway Menu)</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <button onclick="window.print()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-brand-terracotta hover:bg-[#a2462c] text-white font-medium shadow transition">
+        <span class="material-symbols-outlined text-[16px]">print</span>
+        <span>طباعة / حفظ PDF</span>
+      </button>
+      <span class="text-white/50 text-[11px]">الأسعار بالليرة اللبنانية (LBP)</span>
+    </div>
+  </div>
+
+  <!-- Main Menu Sheet (Standard Presentation Layout ~1120px) -->
+  <main class="page-shadow max-w-[1140px] w-full bg-brand-cream border border-[#e3dccf] rounded-2xl overflow-hidden shadow-2xl relative">
+    
+    <!-- Top Ornamental Bar -->
+    <div class="h-2.5 bg-gradient-to-r from-brand-deep via-brand-terracotta to-brand-gold w-full"></div>
+
+    <!-- Header Section -->
+    <header class="pt-8 pb-6 px-8 border-b border-brand-border bg-gradient-to-b from-brand-subtle to-brand-cream relative">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        
+        <!-- Left: Location & Order Details (Bilingual) -->
+        <div class="text-right md:w-1/3 order-2 md:order-1">
+          <div class="flex items-center gap-2 text-brand-terracotta font-semibold text-sm">
+            <span class="material-symbols-outlined text-base">location_on</span>
+            <span>بيروت - عين المريسة | شارع الكورنيش</span>
+          </div>
+          <div class="text-xs text-brand-muted mt-1 latin-text">
+            Beirut - Ain El Mreisseh, Corniche Area
+          </div>
+          <div class="flex items-center gap-2 mt-2 text-xs text-brand-charcoal font-medium">
+            <span class="material-symbols-outlined text-sm text-brand-gold">call</span>
+            <span class="latin-text font-bold">Delivery &amp; Takeout: 01-365288 / 70-123456</span>
+          </div>
+        </div>
+
+        <!-- Center: Emblem & Restaurant Name -->
+        <div class="text-center order-1 md:order-2 flex flex-col items-center">
+          <div class="w-14 h-14 rounded-full bg-brand-navy text-brand-gold flex items-center justify-center border-2 border-brand-gold shadow-md mb-2">
+            <span class="material-symbols-outlined text-3xl">bakery_dining</span>
+          </div>
+          <h1 class="arabic-title text-3xl md:text-4xl font-bold text-brand-navy tracking-wide">
+            معجنات عين المريسة
+          </h1>
+          <p class="latin-text text-sm md:text-base font-bold text-brand-terracotta tracking-widest uppercase mt-0.5">
+            Mouajant Ain Al Mrayse
+          </p>
+          <div class="flex items-center gap-3 text-xs text-brand-muted mt-1 font-medium">
+            <span>انتاج طازج على مدار اليوم</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
+            <span class="latin-text">Traditional Lebanese Bakery Since 1984</span>
+          </div>
+        </div>
+
+        <!-- Right: Oven / Dough Badge & Quality Promise -->
+        <div class="text-center md:text-left md:w-1/3 order-3 flex flex-col md:items-end justify-center">
+          <div class="bg-white/80 border border-brand-border px-3.5 py-2 rounded-xl text-right inline-block shadow-sm">
+            <div class="text-xs font-bold text-brand-navy flex items-center gap-1.5 justify-end">
+              <span>خيار العجينة السمراء متوفر</span>
+              <span class="material-symbols-outlined text-sm text-brand-olive">grain</span>
+            </div>
+            <p class="text-[11px] text-brand-muted latin-text mt-0.5">
+              Available Brown Dough
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Main Content Area: 2 Large Columns Layout -->
+    <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- ================= COLUMN 1 (Left 7 Cols): MANAKISH (Core Table) ================= -->
+      <section class="lg:col-span-7 bg-white rounded-xl border border-brand-border p-5 shadow-sm">
+        
+        <!-- Section Header -->
+        <div class="flex items-center justify-between pb-3 mb-4 border-b-2 border-brand-navy">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-6 bg-brand-navy rounded-sm"></span>
+            <div>
+              <h2 class="text-xl font-bold text-brand-navy leading-none">مناقيش</h2>
+              <span class="latin-text text-xs text-brand-muted font-semibold uppercase tracking-wider">Traditional Manakish</span>
+            </div>
+          </div>
+          <span class="text-[11px] bg-brand-subtle text-brand-deep px-2.5 py-1 rounded-md font-medium">
+            عادي • مشروحة • أسمر
+          </span>
+        </div>
+
+        <!-- Manakish Multi-Option Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-right text-xs">
+            <thead>
+              <tr class="bg-brand-navy text-white text-[11px]">
+                <th class="py-2.5 px-3 rounded-tr-lg font-bold">الصنف <span class="latin-text text-[10px] text-brand-gold font-normal">/ Item</span></th>
+                <th class="py-2.5 px-2 text-center font-bold">عادي<br><span class="latin-text text-[9px] text-white/70">Regular</span></th>
+                <th class="py-2.5 px-2 text-center font-bold">مشروحة<br><span class="latin-text text-[9px] text-white/70">Mashrouha</span></th>
+                <th class="py-2.5 px-2 text-center font-bold">أسمر<br><span class="latin-text text-[9px] text-white/70">Brown</span></th>
+                <th class="py-2.5 px-2 rounded-tl-lg text-center font-bold">أسمر مشروحة<br><span class="latin-text text-[9px] text-white/70">Brown Mash.</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60">
+              
+              <!-- 4 Cheese -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">جبنة 4 cheese</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Four Cheese Blend</div>
+                </td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">350,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">420,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">370,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">430,000</td>
+              </tr>
+
+              <!-- بندورة وبصل -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">بندورة وبصل</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Tomato &amp; Onion</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">220,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">270,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">240,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">300,000</td>
+              </tr>
+
+              <!-- بندورة وبصل مع جبنة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">بندورة وبصل مع جبنة</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Tomato &amp; Onion with Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">300,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">380,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">320,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">370,000</td>
+              </tr>
+
+              <!-- بيبيروني مع جبنة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">بيبيروني مع جبنة</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Pepperoni &amp; Melted Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">420,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- بيكون وقشقوان -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">بيكون وقشقوان</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Picon &amp; Kashkaval</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">250,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">280,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">380,000</td>
+              </tr>
+
+              <!-- جبنة عكاوي -->
+              <tr class="hover:bg-brand-subtle/50 transition bg-amber-50/30">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-navy text-sm flex items-center gap-1.5">
+                    <span>جبنة عكاوي</span>
+                    <span class="text-[10px] bg-brand-gold/20 text-brand-navy px-1.5 py-0.2 rounded font-normal">الأكثر طلباً</span>
+                  </div>
+                  <div class="latin-text text-[11px] text-brand-muted">Traditional Akkawi Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">250,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">350,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">300,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-navy">380,000</td>
+              </tr>
+
+              <!-- جبنة وحبش -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">جبنة وحبش</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Turkey &amp; Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">400,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">450,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">420,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">480,000</td>
+              </tr>
+
+              <!-- حلوم -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">حلوم</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Pure Halloumi Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">300,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">380,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">320,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">400,000</td>
+              </tr>
+
+              <!-- حلوم وبيستو -->
+              <tr class="hover:bg-brand-subtle/50 transition bg-emerald-50/40">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-olive text-sm flex items-center gap-1.5">
+                    <span>حلوم وبيستو</span>
+                    <span class="text-[10px] bg-emerald-100 text-emerald-800 px-1.5 py-0.2 rounded font-normal">مميز</span>
+                  </div>
+                  <div class="latin-text text-[11px] text-brand-muted">Halloumi &amp; Basil Pesto</div>
+                </td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-olive">350,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-olive">430,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-olive">360,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-brand-olive">440,000</td>
+              </tr>
+
+              <!-- زعتر -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">زعتر بلدي</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Wild Lebanese Zaatar</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">120,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">170,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">140,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">180,000</td>
+              </tr>
+
+              <!-- زعتر مع خضرة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">زعتر مع خضرة</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Zaatar with Fresh Veggies</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">150,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">200,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">170,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">220,000</td>
+              </tr>
+
+              <!-- سجق -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">سجق متبل</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Spiced Soujouk</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">260,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- كشك -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">كشك بلدي</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Traditional Village Kishk</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">220,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">270,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">240,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">300,000</td>
+              </tr>
+
+              <!-- كشك مع جبنة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">كشك مع جبنة</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Kishk with Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal font-medium">280,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- كفتة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">كفتة بالفرن</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Seasoned Kafta</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">280,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">380,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- كوكتيل -->
+              <tr class="hover:bg-brand-subtle/50 transition bg-amber-50/20">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">كوكتيل (زعتر وجبنة)</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Cocktail (Zaatar &amp; Cheese)</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">230,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">300,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">250,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">350,000</td>
+              </tr>
+
+              <!-- لبنة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">لبنة بلدية</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Fresh Lebanese Labneh</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">220,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">280,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- لحمة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">لحمة بعجين</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Minced Meat (Lahm Bi Ajeen)</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">260,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">300,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- محمرة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">محمرة</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Spicy Red Pepper (Muhammara)</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">220,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">270,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">240,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">300,000</td>
+              </tr>
+
+              <!-- محمرة وجبنة -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">محمرة وجبنة</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Muhammara with Cheese</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">250,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">280,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers font-medium text-brand-navy">380,000</td>
+              </tr>
+
+              <!-- مرتديلا وقشقوان -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">مرتديلا وقشقوان</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Mortadella &amp; Kashkaval</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">420,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">360,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">430,000</td>
+              </tr>
+
+              <!-- منقوشة طاووق -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">منقوشة طاووق</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Marinated Shish Tawouk</div>
+                </td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-brand-charcoal">450,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+              <!-- نوتيلا مع موز -->
+              <tr class="hover:bg-brand-subtle/50 transition">
+                <td class="py-2 px-3">
+                  <div class="font-bold text-brand-charcoal text-sm">نوتيلا مع موز</div>
+                  <div class="latin-text text-[11px] text-brand-muted">Nutella &amp; Fresh Banana</div>
+                </td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-amber-900">250,000</td>
+                <td class="py-2 px-2 text-center font-bold tabular-numbers text-amber-900">350,000</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+                <td class="py-2 px-2 text-center tabular-numbers text-stone-300">-</td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-brand-border flex items-center justify-between text-[11px] text-brand-muted">
+          <span>* جميع المناقيش تحضر طازجة فور الطلب</span>
+          <span class="latin-text text-[10px]">Fresh Dough Rolled Daily</span>
+        </div>
+
+      </section>
+
+      <!-- ================= COLUMN 2 (Right 5 Cols): MOUAJANAT, KA'AK, PIZZA & DRINKS ================= -->
+      <div class="lg:col-span-5 space-y-6">
+
+        <!-- 1. معجنات وفاخرات الفرن (Bakery Pastries) -->
+        <section class="bg-white rounded-xl border border-brand-border p-5 shadow-sm">
+          <div class="flex items-center justify-between pb-2 mb-3 border-b-2 border-brand-terracotta">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-5 bg-brand-terracotta rounded-sm"></span>
+              <div>
+                <h3 class="text-base font-bold text-brand-navy">معجنات وفطاير</h3>
+                <span class="latin-text text-[11px] text-brand-muted font-semibold">Special Pastries &amp; Tarts</span>
+              </div>
+            </div>
+            <span class="text-[10px] text-brand-muted font-medium">LBP بالقطعة</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs">
+            
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">تارت 4 cheese</span>
+                <span class="block latin-text text-[10px] text-brand-muted">4-Cheese Tart</span>
+              </div>
+              <span class="font-bold tabular-numbers text-brand-navy">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">صاروخ 4 cheese</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Saroukh 4 Cheese</span>
+              </div>
+              <span class="font-bold tabular-numbers text-brand-navy">280,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">عش بلبل 4 cheese</span>
+                <span class="block latin-text text-[10px] text-brand-muted">4-Cheese Nest</span>
+              </div>
+              <span class="font-bold tabular-numbers text-brand-navy">280,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">تارت بيكون قشقوان</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Picon &amp; Kashkaval Tart</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">تارت حبش موزاريلا</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Turkey Mozzarella Tart</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">تارت حلوم بيستو</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Halloumi Pesto Tart</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">تارت حلوم موزاريلا</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Halloumi Mozzarella</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">تارت مرتديلا موزريلا</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Mortadella Mozzarella</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">صاروخ جبنة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Cheese Saroukh</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">230,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">صاروخ جبنة بقدونس</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Cheese &amp; Parsley Roll</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">230,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">صاروخ خضرة مع جبنة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Veggie &amp; Cheese Roll</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">250,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">صاروخ محمرة و جبنة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Muhammara &amp; Cheese</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">230,000</span>
+            </div>
+
+            
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">مطبقة قشقوان</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Folded Kashkaval</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">230,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">عش بلبل بيتزا</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Mini Pizza Nest</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">200,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">عش بلبل بيكون قشقوان</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Picon &amp; Kashkaval Nest</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">220,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">عش بلبل لحمة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Meat Nest</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">220,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">طرابلسية لحمة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Tripoli Style Meat</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">180,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">سبانخ بلدي</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Fresh Spinach Pastry</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">أوزي</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Traditional Ouzi</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">150,000</span>
+            </div>
+
+          </div>
+
+          <!-- Snack-size items footer -->
+          <div class="mt-3 pt-2 border-t border-brand-border/70 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-brand-muted">
+            <span class="font-medium text-brand-navy">قطع صغيرة (Mini Bites):</span>
+            <span>سمبوسك جبنة: <b class="tabular-numbers text-brand-charcoal">30,000</b></span>
+            <span>فطاير سبانخ: <b class="tabular-numbers text-brand-charcoal">35,000</b></span>
+            <span>صفيحة بعلبكية: <b class="tabular-numbers text-brand-charcoal">40,000</b></span>
+            <span>اصبع جبنة: <b class="tabular-numbers text-brand-charcoal">35,000</b></span>
+            <span>اصبع لحمة: <b class="tabular-numbers text-brand-charcoal">40,000</b></span>
+            <span>ميني بيتزا: <b class="tabular-numbers text-brand-charcoal">45,000</b></span>
+          </div>
+
+        </section>
+
+        <!-- 2. كعك بيروتي أصيل (Beirut Ka'ak) -->
+        <section class="bg-white rounded-xl border border-brand-border p-5 shadow-sm">
+          <div class="flex items-center justify-between pb-2 mb-3 border-b-2 border-brand-gold">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-5 bg-brand-gold rounded-sm"></span>
+              <div>
+                <h3 class="text-base font-bold text-brand-navy">كعك بالسمسم</h3>
+                <span class="latin-text text-[11px] text-brand-muted font-semibold">Traditional Sesame Ka&#39;ak</span>
+              </div>
+            </div>
+            <span class="text-[10px] bg-amber-100 text-amber-900 px-2 py-0.5 rounded font-medium">كعكة عصرونية</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs">
+            
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-navy">كعك 4 cheese</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Ka&#39;ak 4 Cheeses</span>
+              </div>
+              <span class="font-bold tabular-numbers text-brand-navy">400,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك جبنة عكاوي</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Ka&#39;ak Akkawi Cheese</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">350,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك حبش مع جبنة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Turkey &amp; Melted Cheese</span>
+              </div>
+              <span class="font-bold tabular-numbers text-brand-terracotta">500,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك سجق متبل</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Spiced Soujouk Ka&#39;ak</span>
+              </div>
+              <span class="font-bold tabular-numbers text-brand-terracotta">500,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك حلوم</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Grilled Halloumi Ka&#39;ak</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">400,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك لبنة</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Fresh Labneh Ka&#39;ak</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">350,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك نوتيلا وموز</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Nutella &amp; Banana Ka&#39;ak</span>
+              </div>
+              <span class="tabular-numbers text-amber-900 font-bold">400,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك خضرا مع جبنة ميني</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Mini Veggie Cheese Ka&#39;ak</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">250,000</span>
+            </div>
+
+            <div class="flex justify-between items-baseline border-b border-dashed border-brand-border/80 pb-1 col-span-1 sm:col-span-2">
+              <div>
+                <span class="font-bold text-brand-charcoal">كعك بيتزا ميني</span>
+                <span class="block latin-text text-[10px] text-brand-muted">Mini Pizza Ka&#39;ak</span>
+              </div>
+              <span class="tabular-numbers text-brand-charcoal">320,000</span>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 3. بيتزا الفرن ومشروبات باردة (Pizza & Beverages Combined Row) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          
+          <!-- بيتزا -->
+          <section class="bg-white rounded-xl border border-brand-border p-4 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1.5 pb-2 mb-2 border-b border-brand-border">
+                <span class="material-symbols-outlined text-brand-terracotta text-lg">local_pizza</span>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-navy">بيتزا بالفرن الحجري</h4>
+                  <span class="latin-text text-[10px] text-brand-muted">Oven Pizzas</span>
+                </div>
+              </div>
+              
+              <div class="space-y-2 text-xs">
+                <div class="flex justify-between items-baseline">
+                  <div>
+                    <span class="font-bold text-brand-charcoal">بيتزا بيبروني</span>
+                    <span class="block latin-text text-[9px] text-brand-muted">Pepperoni Pizza</span>
+                  </div>
+                  <span class="font-bold tabular-numbers text-brand-navy">900,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <div>
+                    <span class="font-bold text-brand-charcoal">بيتزا حبش</span>
+                    <span class="block latin-text text-[9px] text-brand-muted">Turkey Pizza</span>
+                  </div>
+                  <span class="tabular-numbers text-brand-charcoal">750,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <div>
+                    <span class="font-bold text-brand-charcoal">بيتزا خضره</span>
+                    <span class="block latin-text text-[9px] text-brand-muted">Vegetarian Pizza</span>
+                  </div>
+                  <span class="tabular-numbers text-brand-charcoal">750,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <div>
+                    <span class="font-bold text-brand-charcoal">بيتزا سجق</span>
+                    <span class="block latin-text text-[9px] text-brand-muted">Soujouk Pizza</span>
+                  </div>
+                  <span class="tabular-numbers text-brand-charcoal">825,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <div>
+                    <span class="font-bold text-brand-charcoal">بيتزا طاووق</span>
+                    <span class="block latin-text text-[9px] text-brand-muted">Tawook Chicken Pizza</span>
+                  </div>
+                  <span class="tabular-numbers text-brand-charcoal">900,000</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 pt-2 border-t border-brand-border/60 text-[10px] text-brand-muted">
+              حجم عائلي وسط مشوي بجبنة الموزاريلا
+            </div>
+          </section>
+
+          <!-- مشروبات ومرطبات -->
+          <section class="bg-white rounded-xl border border-brand-border p-4 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1.5 pb-2 mb-2 border-b border-brand-border">
+                <span class="material-symbols-outlined text-brand-olive text-lg">local_drink</span>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-navy">مرطبات ومشروبات</h4>
+                  <span class="latin-text text-[10px] text-brand-muted">Cold Beverages</span>
+                </div>
+              </div>
+
+              <div class="space-y-1.5 text-xs">
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">لبن عيران بارد <span class="latin-text text-[10px] text-brand-muted">Laban Ayran</span></span>
+                  <span class="font-bold tabular-numbers text-brand-navy">90,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">بيبسي / سفن أب كان <span class="latin-text text-[10px] text-brand-muted">Can</span></span>
+                  <span class="tabular-numbers text-brand-charcoal">100,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">ميرندا كان <span class="latin-text text-[10px] text-brand-muted">Mirinda Can</span></span>
+                  <span class="tabular-numbers text-brand-charcoal">100,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">بيبسي / سفن أب بلاستيك <span class="latin-text text-[10px] text-brand-muted">Plastic</span></span>
+                  <span class="tabular-numbers text-brand-charcoal">80,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">عصير مستر جوسي تفاح / مانجو / برتقال</span>
+                  <span class="tabular-numbers text-brand-charcoal">50,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">عصير تروبيكانا رمان / برتقال</span>
+                  <span class="tabular-numbers text-brand-charcoal">50,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">توب جوس <span class="latin-text text-[10px] text-brand-muted">Top Juice</span></span>
+                  <span class="tabular-numbers text-brand-charcoal">50,000</span>
+                </div>
+                <div class="flex justify-between items-baseline">
+                  <span class="text-brand-charcoal">مياه معدنية صغيرة <span class="latin-text text-[10px] text-brand-muted">Water</span></span>
+                  <span class="font-medium tabular-numbers text-brand-charcoal">35,000</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 pt-2 border-t border-brand-border/60 text-[10px] text-brand-muted flex items-center justify-between">
+              <span>جميع المشروبات تقدم باردة</span>
+              <span class="latin-text text-[9px]">All drinks are served cold</span>
+            </div>
+          </section>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Footer Banner / Notes -->
+    <footer class="bg-brand-navy text-white px-8 py-4 border-t border-brand-border flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-brand-gold text-base">verified</span>
+        <span>صحتين وهنا! نستخدم أجود أنواع الزيوت البلدية والأجبان الطازجة يومياً.</span>
+      </div>
+      <div class="flex items-center gap-4 text-white/70 latin-text text-[11px]">
+        <span>Follow us @mouajant.ainmrayse</span>
+        <span>•</span>
+        <span>All prices are in LBP &amp; include VAT</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <div class="no-print mt-6 text-center text-xs text-white/50 max-w-lg">
+    نصيحة: يمكنك تعديل الأسعار أو الأصناف مباشرة بالضغط على &#34;View Code&#34; وتعديل أي رقم أو نص بسهولة تامة، أو حفظها مباشرة بتنسيق PDF عالي الدقة.
+  </div>
+
+
+
+</body></html>
